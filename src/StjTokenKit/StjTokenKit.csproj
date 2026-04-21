@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>StjTokenKit</AssemblyName>
+    <RootNamespace>StjTokenKit</RootNamespace>
+    <PackageId>StjTokenKit</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>continuum915</Authors>
+    <Description>Predictable, typed helpers for working with System.Text.Json and Newtonsoft.Json DOM values.</Description>
+    <PackageTags>json;system-text-json;jsonelement;jsondocument;newtonsoft-json;jtoken;jobject;jarray</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/continuum915/stjtokenkit</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/continuum915/stjtokenkit</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\"/>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+</Project>

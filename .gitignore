@@ -1,0 +1,74 @@
+## Visual Studio ##
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.vsto
+.vs/
+.vsconfig
+
+## NuGet ##
+packages/
+*.nupkg
+*.snupkg
+# Use the NuGet restore command instead of committing packages
+!**/packages/build/
+# Keep NuGet.Config and project.assets.json
+!**/NuGet.Config
+!**/project.assets.json
+
+## MSBuild and IDE ##
+*.swp
+*~
+*.tmp
+*.bak
+*.cache
+*.log
+*.tlog
+*.lastbuildstate
+*.unsuccessfulbuild
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pfx
+*.publishsettings
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vsto
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vsto
+
+## Test Results ##
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+*.mresource
+
+## Operating System ##
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Linux
+*~
+
+## Local Configuration ##
+*.env
+*.env.*
+appsettings.json
+!appsettings.json # Often project settings are committed, but secrets shouldn't be
+# If you use secrets.json, it's usually in %APPDATA%\Microsoft\UserSecrets\<user_secrets_id>\secrets.json

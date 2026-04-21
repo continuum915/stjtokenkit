@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/StjTokenKit/StjTokenKit.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/StjTokenKit.Tests/StjTokenKit.Tests.csproj" />
+  </Folder>
+</Solution>
